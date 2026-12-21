@@ -4,9 +4,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      tag_name:
+        description: GitHub release tag for the test APK
+        required: true
+        default: v0.1.0
+        type: string
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -36,3 +42,17 @@ jobs:
           name: Arcanocraft-Android-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+
+      - name: Publish test APK release
+        if: github.event_name == 'workflow_dispatch'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag_name }}
+          name: Arcanocraft Android ${{ inputs.tag_name }}
+          body: |
+            Installable debug APK for testing. Enable installation from this source on Android when prompted.
+          prerelease: true
+          make_latest: false
+          files: app/build/outputs/apk/debug/app-debug.apk
+          fail_on_unmatched_files: true
