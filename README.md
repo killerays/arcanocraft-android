@@ -10,7 +10,7 @@ Choose “Alojar en este dispositivo” from the main menu on Android. The Andro
 
 ## APK
 
-Every push to `main` builds a debug-signed installable APK and uploads it as the `Arcanocraft-Android-APK` workflow artifact. Download `app-debug.apk` from the latest successful workflow run and install it on an Android device.
+The installable debug-signed Android APK is available here: [Download APK (v0.1.0)](https://github.com/killerays/arcanocraft-android/releases/download/v0.1.0/app-debug.apk). See [all GitHub releases](https://github.com/killerays/arcanocraft-android/releases) for release notes. Every push to `main` also builds an APK workflow artifact for testing.
 
 ## Browser version
 
