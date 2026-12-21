@@ -7,3 +7,7 @@ The Android shell uses the system WebView with hardware acceleration, JavaScript
 ## APK
 
 Every push to `main` builds a debug-signed installable APK and uploads it as the `Arcanocraft-Android-APK` workflow artifact. Download `app-debug.apk` from the latest successful workflow run and install it on an Android device.
+
+## Browser version
+
+[Play Arcanocraft in a browser](https://killerays.github.io/arcanocraft-android/). This page is deployed from the same HTML/Three.js engine bundled in the APK and works in mobile Safari; it is not the Swift/SceneKit iOS build.
