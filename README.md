@@ -10,7 +10,7 @@ Choose “Alojar en este dispositivo” from the main menu on Android. The Andro
 
 ## APK
 
-The installable debug-signed Android APK is available here: [Download APK (v0.1.0)](https://github.com/killerays/arcanocraft-android/releases/download/v0.1.0/app-debug.apk). See [all GitHub releases](https://github.com/killerays/arcanocraft-android/releases) for release notes. Every push to `main` also builds an APK workflow artifact for testing.
+The installable debug-signed Android APK is available here: [Download APK (v1.1.0)](https://github.com/killerays/arcanocraft-android/releases/download/v1.1.0/app-debug.apk). See [all GitHub releases](https://github.com/killerays/arcanocraft-android/releases) for release notes. Every push to `main` also builds an APK workflow artifact for testing.
 
 ## Browser version
 
